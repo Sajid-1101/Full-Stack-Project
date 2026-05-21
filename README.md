@@ -63,7 +63,7 @@
 
 ```bash
 git clone https://github.com/wiseweb-works/mern-employee-shift-manager.git
-cd Full-Stack_Project
+cd Full-Stack-Project
 ```
 
 ### Backend Setup
